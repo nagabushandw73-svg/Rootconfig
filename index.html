@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RootConfigs - Minecraft Plugin Configs</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+header {
+  background: #020617;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+button {
+  background: #22c55e;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+}
+button:hover { opacity: 0.85; }
+
+#sections {
+  padding: 20px;
+}
+.section {
+  background: #020617;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 8px;
+}
+input, textarea {
+  width: 100%;
+  margin-top: 5px;
+  padding: 6px;
+  background: #020617;
+  border: 1px solid #22c55e;
+  color: white;
+  border-radius: 5px;
+}
+.admin-only { display: none; }
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>🌱 RootConfigs</h2>
+  <div>
+    <button onclick="openAdmin()">Admin</button>
